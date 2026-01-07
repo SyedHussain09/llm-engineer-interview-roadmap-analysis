@@ -1,0 +1,21 @@
+category,subcategory,topic,key_points,common_questions,resources,practice_tips,priority_level
+"Technical Fundamentals","Mathematics","Linear Algebra","Vectors, matrices, eigenvalues, SVD, PCA","Explain PCA intuitively. What are eigenvalues?","MIT 18.06, 3Blue1Brown YouTube","Implement SVD from scratch, solve linear equations",High
+"Technical Fundamentals","Mathematics","Probability & Statistics","Bayes theorem, distributions, hypothesis testing","Explain Bayes theorem. Difference between MLE and MAP?","StatQuest YouTube, ISL book","Implement Naive Bayes, calculate confidence intervals",High
+"Technical Fundamentals","Machine Learning","Deep Learning","Backpropagation, CNNs, RNNs, attention","Explain backpropagation. How do LSTMs work?","CS231n, Fast.ai","Implement simple NN from scratch",High
+"Technical Fundamentals","Machine Learning","Optimization","Gradient descent variants, Adam, learning rates","Compare Adam vs SGD. What is learning rate decay?","Deep Learning book","Implement optimizer classes",Medium
+"LLM Specific","Architecture","Transformer Architecture","Self-attention, multi-head attention, positional encoding","Explain self-attention mathematically. Why layer norm?","Attention is All You Need paper","Implement attention mechanism",High
+"LLM Specific","Training","Pre-training","Next token prediction, masked language modeling","What is causal attention? How is loss calculated?","BERT/GPT papers","Train small char-level transformer",High
+"LLM Specific","Training","Fine-tuning","LoRA, QLoRA, PEFT, RLHF","Explain LoRA. How does RLHF work?","LoRA paper, InstructGPT paper","Fine-tune small model with LoRA",High
+"LLM Specific","Inference","Optimization","KV caching, quantization, speculative decoding","What is KV caching? Explain 4-bit quantization","vLLM, GGUF blogs","Implement basic KV cache",Medium
+"Generative AI","Applications","RAG Systems","Retrieval, chunking, embedding, reranking","How do you handle context limits? Evaluate RAG?","LlamaIndex docs, ColBERT paper","Build simple RAG with FAISS",High
+"Generative AI","Applications","Agents","ReAct, tool use, planning, memory","Design agent for web research. Handle failures?","LangChain, AutoGen docs","Build agent with function calling",Medium
+"Coding","Implementation","Python","Data structures, NumPy, PyTorch/TF","Optimize matrix operations. Debug memory issues","LeetCode, Real Python","Code without libraries, memory profiling",High
+"Coding","Implementation","System Design","Scalable inference, batching, load balancing","Design LLM serving system for 1M users","System Design Interview book","Draw architecture diagrams",High
+"Coding","Algorithms","Data Structures","Trees, graphs, hashing, dynamic programming","Implement trie for autocomplete","CTCI, LeetCode","Daily coding challenge",Medium
+"Practical Knowledge","Deployment","MLOps","Docker, Kubernetes, CI/CD, monitoring","How to monitor model drift? A/B testing setup?","MLOps Zoomcamp","Dockerize model service",High
+"Practical Knowledge","Deployment","Cloud Services","AWS SageMaker, GCP Vertex AI, Azure ML","Compare managed services. Cost optimization?","Cloud provider docs","Deploy model on cloud",Medium
+"Non-Technical","Communication","Explainability","Interpretability vs explainability, SHAP, LIME","Explain complex model to non-technical stakeholder","Interpretable ML book","Practice whiteboard explanations",High
+"Non-Technical","Communication","Ethics","Bias, fairness, transparency, misinformation","Handle biased model output? Ethical considerations?","AI Ethics papers","Case study analysis",Medium
+"Interview Process","Preparation","Company Research","Products, tech stack, recent papers, culture","What interests you about our AI work?","Company blog, arXiv","List 5 questions for interviewers",High
+"Interview Process","Preparation","Project Discussion","STAR method, metrics, challenges, impact","Walk through your most challenging project","Google's X-Y-Z method","Prepare 2-3 project stories",High
+"Trends & Awareness","Latest","Recent Advances","Mixture of Experts, long context, multimodal","Recent improvements in efficiency?","ArXiv daily, AI conferences","Summarize recent paper",Medium
